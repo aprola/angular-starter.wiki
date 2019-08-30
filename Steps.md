@@ -1,10 +1,10 @@
 Welcome to aprola angular-starter wiki!
 
-# first add universal
+## first add universal
 
 ```ng add @nguniversal/express-engine --clientProject angular-starter```
 
-# add prerender.ts
+## add prerender.ts
 
 ```typescript
 import 'zone.js/dist/zone-node';
@@ -47,11 +47,11 @@ async function renderRoute(document: string, route: string) {
 
 ```
 
-# add renderModuleFactory to main.server.ts
+## add renderModuleFactory to main.server.ts
 
 ```export { renderModuleFactory } from '@angular/platform-server';```
 
-# add prerender to webpack.server.config.js
+## add prerender to webpack.server.config.js
 
 ```
 entry: {
@@ -61,7 +61,7 @@ entry: {
   },
 ```
 
-# add app shell
+## add app shell
 
 ```ng generate app-shell --client-project angular-starter --universal-project server-app --route app-shell```
 
